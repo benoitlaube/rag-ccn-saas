@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG CCN - Conventions Collectives Intelligentes</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-search"></i>
+                <span>RAG CCN</span>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link">Accueil</a>
+                <a href="#features" class="nav-link">Fonctionnalités</a>
+                <a href="#pricing" class="nav-link">Tarifs</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <button class="btn-login" onclick="showLoginModal()">Connexion</button>
+                <button class="btn-signup" onclick="showSignupModal()">Inscription</button>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page d'accueil -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1>Conventions Collectives Intelligentes</h1>
+                <p>Accédez instantanément aux informations de vos conventions collectives grâce à l'IA. Posez vos questions en langage naturel et obtenez des réponses précises et contextuelles.</p>
+                <div class="hero-buttons">
+                    <button class="btn-primary" onclick="showSignupModal()">Commencer gratuitement</button>
+                    <button class="btn-secondary" onclick="showDemo()">Voir la démo</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="chat-demo">
+                    <div class="chat-header">
+                        <i class="fas fa-comments"></i>
+                        <span>Assistant CCN</span>
+                    </div>
+                    <div class="chat-messages">
+                        <div class="message bot">
+                            <i class="fas fa-robot"></i>
+                            <div class="message-content">
+                                Bonjour ! Je peux vous aider avec vos questions sur les conventions collectives. Que souhaitez-vous savoir ?
+                            </div>
+                        </div>
+                        <div class="message user">
+                            <div class="message-content">
+                                Quel est le salaire minimum pour un ouvrier en travaux publics ?
+                            </div>
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="message bot">
+                            <i class="fas fa-robot"></i>
+                            <div class="message-content">
+                                Selon la CCN des Travaux Publics, le salaire minimum pour un ouvrier qualifié est de 1 850€ brut mensuel au 1er échelon.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fonctionnalités -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2>Fonctionnalités</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-brain"></i>
+                    <h3>IA Intelligente</h3>
+                    <p>Recherche sémantique avancée pour comprendre vos questions en langage naturel.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-file-contract"></i>
+                    <h3>CCN Complètes</h3>
+                    <p>Accès aux conventions collectives les plus importantes : Travaux Publics, Métallurgie, FEHAP, etc.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-comments"></i>
+                    <h3>Chat Interactif</h3>
+                    <p>Interface de chat intuitive pour poser vos questions et obtenir des réponses instantanées.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-credit-card"></i>
+                    <h3>Facturation Simple</h3>
+                    <p>Abonnement mensuel flexible : payez uniquement pour les CCN qui vous intéressent.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tarifs -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <h2>Tarifs</h2>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>1 CCN</h3>
+                    <div class="price">29,99€<span>/mois</span></div>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Accès à 1 convention collective</li>
+                        <li><i class="fas fa-check"></i> Recherche illimitée</li>
+                        <li><i class="fas fa-check"></i> Support par email</li>
+                        <li><i class="fas fa-check"></i> Mises à jour automatiques</li>
+                    </ul>
+                    <button class="btn-primary" onclick="selectPlan(1)">Choisir</button>
+                </div>
+                <div class="pricing-card popular">
+                    <div class="popular-badge">Populaire</div>
+                    <h3>3 CCN</h3>
+                    <div class="price">89,97€<span>/mois</span></div>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Accès à 3 conventions collectives</li>
+                        <li><i class="fas fa-check"></i> Recherche illimitée</li>
+                        <li><i class="fas fa-check"></i> Support prioritaire</li>
+                        <li><i class="fas fa-check"></i> Mises à jour automatiques</li>
+                        <li><i class="fas fa-check"></i> Export des réponses</li>
+                    </ul>
+                    <button class="btn-primary" onclick="selectPlan(3)">Choisir</button>
+                </div>
+                <div class="pricing-card">
+                    <h3>6 CCN</h3>
+                    <div class="price">179,94€<span>/mois</span></div>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Accès à toutes les CCN</li>
+                        <li><i class="fas fa-check"></i> Recherche illimitée</li>
+                        <li><i class="fas fa-check"></i> Support téléphonique</li>
+                        <li><i class="fas fa-check"></i> Mises à jour automatiques</li>
+                        <li><i class="fas fa-check"></i> Export des réponses</li>
+                        <li><i class="fas fa-check"></i> API personnalisée</li>
+                    </ul>
+                    <button class="btn-primary" onclick="selectPlan(6)">Choisir</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modals -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('loginModal')">&times;</span>
+            <h2>Connexion</h2>
+            <form id="loginForm" class="auth-form">
+                <div class="form-group">
+                    <label for="loginEmail">Email</label>
+                    <input type="email" id="loginEmail" required>
+                </div>
+                <div class="form-group">
+                    <label for="loginPassword">Mot de passe</label>
+                    <input type="password" id="loginPassword" required>
+                </div>
+                <button type="submit" class="btn-primary">Se connecter</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="signupModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('signupModal')">&times;</span>
+            <h2>Inscription</h2>
+            <form id="signupForm" class="auth-form">
+                <div class="form-group">
+                    <label for="signupName">Nom complet</label>
+                    <input type="text" id="signupName" required>
+                </div>
+                <div class="form-group">
+                    <label for="signupEmail">Email</label>
+                    <input type="email" id="signupEmail" required>
+                </div>
+                <div class="form-group">
+                    <label for="signupPassword">Mot de passe</label>
+                    <input type="password" id="signupPassword" required>
+                </div>
+                <button type="submit" class="btn-primary">S'inscrire</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

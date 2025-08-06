@@ -1,0 +1,23 @@
+[
+  {
+    "email": "test@example.com",
+    "password": "$2b$12$tMPQlWp41i94pUNKxvLZveCNYNnRQRCORW.bH2wPcX7i7i0WKTVKq",
+    "name": "Utilisateur Test",
+    "subscriptions": [
+      "0015"
+    ],
+    "id": "afc784f0-90fb-4602-a2e4-5229d9907975",
+    "created_at": "2025-08-06T15:13:38.984474",
+    "updated_at": "2025-08-06T20:39:01.634559",
+    "is_active": true,
+    "subscribed_ccns": [
+      "7001",
+      "0051",
+      "6501",
+      "0015",
+      "0066",
+      "7012"
+    ],
+    "stripe_customer_id": "mock_customer_123"
+  }
+]

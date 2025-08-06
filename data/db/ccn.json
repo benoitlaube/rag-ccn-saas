@@ -1,0 +1,56 @@
+[
+  {
+    "idcc": "0015",
+    "title": "Convention Collective Nationale des Services Num\u00e9riques",
+    "description": "Test",
+    "status": "active",
+    "id": "f7571acb-8ead-4478-a603-d6f9ef96603c",
+    "created_at": "2025-08-06T15:12:51.897317",
+    "updated_at": "2025-08-06T15:12:51.897834"
+  },
+  {
+    "idcc": "7012",
+    "title": "Arr\u00eat\u00e9 portant extension d'avenants \u00e0 la convention collective nationale de travail concernant les centres \u00e9questres. JORF 6 mars 1992.",
+    "description": "Convention collective nationale des centres \u00e9questres",
+    "status": "active",
+    "id": "02e4467f-6ab6-42f3-b697-91180d0d5d97",
+    "created_at": "2025-08-06T20:04:51.054670",
+    "updated_at": "2025-08-06T20:04:51.055418"
+  },
+  {
+    "idcc": "7001",
+    "title": "Convention Collective Nationale des Travaux Publics",
+    "description": "Convention collective nationale des travaux publics, du b\u00e2timent et des installations diverses",
+    "status": "active",
+    "id": "81cd367f-6365-498c-b602-30fbd786f42a",
+    "created_at": "2025-08-06T20:22:09.830836",
+    "updated_at": "2025-08-06T20:22:09.831262"
+  },
+  {
+    "idcc": "6501",
+    "title": "Convention Collective Nationale de la M\u00e9tallurgie",
+    "description": "Convention collective nationale de la m\u00e9tallurgie et des industries connexes",
+    "status": "active",
+    "id": "911c8c30-3684-441a-88c2-8b343e56f9ce",
+    "created_at": "2025-08-06T20:22:09.848018",
+    "updated_at": "2025-08-06T20:22:09.848036"
+  },
+  {
+    "idcc": "0051",
+    "title": "Convention Collective Nationale FEHAP 51",
+    "description": "Convention collective nationale des \u00e9tablissements priv\u00e9s de sant\u00e9 \u00e0 but non lucratif",
+    "status": "active",
+    "id": "adb23df0-101e-4114-860a-c3cce5dbaf4c",
+    "created_at": "2025-08-06T20:22:09.875876",
+    "updated_at": "2025-08-06T20:22:09.875903"
+  },
+  {
+    "idcc": "0066",
+    "title": "Convention Collective Nationale FEHAP 66",
+    "description": "Convention collective nationale des \u00e9tablissements m\u00e9dico-sociaux priv\u00e9s \u00e0 but non lucratif",
+    "status": "active",
+    "id": "e3bb2c6a-b1ca-44c7-a726-83afa9793593",
+    "created_at": "2025-08-06T20:22:09.909803",
+    "updated_at": "2025-08-06T20:22:09.909838"
+  }
+]

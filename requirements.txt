@@ -1,0 +1,48 @@
+# API Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+
+# Authentification
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-multipart==0.0.6
+
+# Base de données vectorielle
+chromadb==0.4.18
+sentence-transformers==2.2.2
+
+# Traitement de texte
+langchain==0.0.350
+langchain-community==0.0.1
+langchain-openai==0.0.2
+
+# Stripe
+stripe==7.8.0
+
+# HTTP requests
+httpx==0.25.2
+requests==2.31.0
+
+# Variables d'environnement
+python-dotenv==1.0.0
+
+# Validation des données
+pydantic==2.5.0
+pydantic-settings==2.1.0
+
+# Utilitaires
+python-dateutil==2.8.2
+pytz==2023.3
+
+# Logging
+loguru==0.7.2
+
+# CORS
+fastapi-cors==0.0.6
+
+# Rate limiting
+slowapi==0.1.9
+
+# Tests
+pytest==7.4.3
+pytest-asyncio==0.21.1 
